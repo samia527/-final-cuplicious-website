@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Cuplicious</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <img src="loader.jpeg" alt="Loading" class="loader-image">
+            <p class="loader-text">Loading Shop...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logotext.jpeg" alt="Cufee Logo" class="logo-image">
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="shop.html" class="nav-link active">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="cart-icon-wrapper">
+                <button class="cart-icon-btn" id="cartIconBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Shop Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Buy Cuplicious Now</h1>
+            <p class="page-subtitle">Premium edible cups delivered to your door</p>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section">
+        <div class="container">
+            <div class="shop-layout">
+                
+                <!-- Products Column -->
+                <div class="shop-products">
+                    <h2 class="shop-section-title">Available Products</h2>
+                    
+                    <div class="shop-grid" id="shopGrid">
+                        
+                        <!-- Shop Item 1 - Wafer Cup -->
+                        <div class="shop-item" data-id="1" data-name="Wafer Cup" data-price="Rs599">
+                            <div class="shop-item-image">
+                                <img src="wafer cup.jpeg" alt="Wafer Cup">
+                            </div>
+                            <div class="shop-item-info">
+                                <h3 class="shop-item-name">Wafer Cup</h3>
+                                <p class="shop-item-desc">Light, crispy wafer texture.</p>
+                                <p class="shop-item-price">Rs599</p>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" data-id="1">−</button>
+                                    <input type="number" class="qty-input" id="qty-1" value="1" min="1" max="99" readonly>
+                                    <button class="qty-btn plus" data-id="1">+</button>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="1">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Shop Item 2 - Vanilla -->
+                        <div class="shop-item" data-id="2" data-name="Vanilla" data-price="Rs799">
+                            <div class="shop-item-image">R
+                                <img src="vanilla.jpeg" alt="Vanilla Cup">
+                            </div>
+                            <div class="shop-item-info">
+                                <h3 class="shop-item-name">Vanilla</h3>
+                                <p class="shop-item-desc">Madagascar vanilla. Smooth and sweet.</p>
+                                <p class="shop-item-price">Rs799</p>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" data-id="2">−</button>
+                                    <input type="number" class="qty-input" id="qty-2" value="1" min="1" max="99" readonly>
+                                    <button class="qty-btn plus" data-id="2">+</button>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="2">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Shop Item 3 - Dark Chocolate -->
+                        <div class="shop-item" data-id="3" data-name="Dark Chocolate" data-price="Rs999">
+                            <div class="shop-item-image">
+                                <img src="dark chocolate.jpeg" alt="Dark Chocolate Cup">
+                            </div>
+                            <div class="shop-item-info">
+                                <h3 class="shop-item-name">Dark Chocolate</h3>
+                                <p class="shop-item-desc">Rich 70% cocoa. Coffee lover's dream.</p>
+                                <p class="shop-item-price">Rs999</p>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" data-id="3">−</button>
+                                    <input type="number" class="qty-input" id="qty-3" value="1" min="1" max="99" readonly>
+                                    <button class="qty-btn plus" data-id="3">+</button>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="3">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Shop Item 4 - Original -->
+                        <div class="shop-item" data-id="4" data-name="Original" data-price="Rs499">
+                            <div class="shop-item-image">
+                                <img src="orignal.jpeg" alt="Original Cup">
+                            </div>
+                            <div class="shop-item-info">
+                                <h3 class="shop-item-name">Original</h3>
+                                <p class="shop-item-desc">Classic taste. Timeless quality.</p>
+                                <p class="shop-item-price">Rs499</p>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" data-id="4">−</button>
+                                    <input type="number" class="qty-input" id="qty-4" value="1" min="1" max="99" readonly>
+                                    <button class="qty-btn plus" data-id="4">+</button>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="4">Add to Cart</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Shopping Cart Sidebar -->
+                <div class="cart-sidebar" id="cartSidebar">
+                    <div class="cart-header">
+                        <h3 class="cart-title">Shopping Cart</h3>
+                        <button class="cart-close" id="cartClose">✕</button>
+                    </div>
+
+                    <div class="cart-items" id="cartItems">
+                        <div class="cart-empty" id="cartEmpty">
+                            <p>Your cart is empty</p>
+                            <p class="cart-empty-icon">🛒</p>
+                        </div>
+                    </div>
+
+                    <div class="cart-footer" id="cartFooter">
+                        <div class="cart-total">
+                            <span class="cart-total-label">Total:</span>
+                            <span class="cart-total-price" id="cartTotal">$0.00</span>
+                        </div>
+                        <button class="btn-checkout" id="checkoutBtn">Proceed to Checkout</button>
+                        <button class="btn-clear-cart" id="clearCartBtn">Clear Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content">
+            <button class="modal-close" id="modalClose">✕</button>
+            <h2 class="checkout-title">Checkout</h2>
+            
+            <div class="checkout-summary">
+                <h3 class="summary-title">Order Summary</h3>
+                <div id="checkoutItems"></div>
+                <div class="checkout-total">
+                    <span>Total Amount:</span>
+                    <span class="checkout-total-price" id="checkoutTotal">$0.00</span>
+                </div>
+            </div>
+
+            <form class="checkout-form" id="checkoutForm">
+                <h3 class="form-section-title">Shipping Information</h3>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-input" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" placeholder="john@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Address</label>
+                    <input type="text" class="form-input" placeholder="123 Main Street" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">City</label>
+                        <input type="text" class="form-input" placeholder="New York" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Zip Code</label>
+                        <input type="text" class="form-input" placeholder="10001" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-place-order">Place Order</button>
+            </form>
+
+            <div class="order-success" id="orderSuccess">
+                <div class="success-icon">✓</div>
+                <h3 class="success-title">Order Placed Successfully!</h3>
+                <p class="success-message">Thank you for your purchase. You'll receive a confirmation email shortly.</p>
+                <button class="btn-continue-shopping" id="continueShoppingBtn">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="LOGO.jpeg" alt="Cufee" class="footer-logo-img">
+                    <p class="footer-tagline">Drink responsibly. Eat deliciously.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="products.html">Products</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cuplicious. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

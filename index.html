@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuplicious</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Page Loader with YOUR image -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <img src="loader.jpeg" alt="Loading" class="loader-image">
+            <p class="loader-text">Brewing Experience...</p>
+        </div>
+    </div>
+
+    <!-- Navigation with YOUR logo -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logotext.jpeg" alt="Cuplicious" class="logo-image">
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <!-- Cart Icon -->
+            <div class="cart-icon-wrapper">
+                <button class="cart-icon-btn" id="cartIconBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Image Slider -->
+    <section class="hero-home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Pakistan's First<br>Edible Cup</h1>
+                <p class="hero-subtitle">
+                    <br>“Cuplicious hits different.”<br>
+                </p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary">Explore Flavors</a>
+                    <a href="about.html" class="btn btn-secondary">Our Story</a>
+                </div>
+            </div>
+            
+            <!-- IMAGE SLIDER -->
+            <div class="hero-slider">
+                <div class="slider-container">
+                    <div class="slide active">
+                        <img src="wafer cup.jpeg" alt="Wafer Cup">
+                    </div>
+                    <div class="slide">
+                        <img src="vanilla.jpeg" alt="Vanilla Cup">
+                    </div>
+                    <div class="slide">
+                        <img src="dark chocolate.jpeg" alt="Dark Chocolate Cup">
+                    </div>
+                    <div class="slide">
+                        <img src="orignal.jpeg" alt="Original Cup">
+                    </div>
+                </div>
+                
+                <!-- Slider Navigation Dots -->
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+                
+                <!-- Slider Arrows -->
+                <button class="slider-arrow prev" id="prevSlide">‹</button>
+                <button class="slider-arrow next" id="nextSlide">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid with YOUR images -->
+    <section class="features-home">
+        <div class="container">
+            <h2 class="section-title">Why Cuplicious?</h2>
+            
+            <div class="features-grid">
+                <!-- Feature 1 - Pour -->
+                <div class="feature-box">
+                    <div class="feature-image">
+                        <img src="pour.jpeg" alt="Pour Coffee">
+                    </div>
+                    <h3 class="feature-title"> Pour Your Drink</h3>
+                   <P> The perfect start to your treat</P>
+                    <p class="feature-desc">
+        
+                </div>
+                
+                <!-- Feature 2 - Sip -->
+                <div class="feature-box">
+                    <div class="feature-image">
+                        <img src="sip.jpeg" alt="Sip Coffee">
+                    </div>
+                    <h3 class="feature-title">Sip & Enjoy</h3>
+                    <p class="feature-desc">
+                        Experience your favorite drink with a subtle flavor twist.
+                    </p>
+                </div>
+                
+                <!-- Feature 3 - Bite -->
+                <div class="feature-box">
+                    <div class="feature-image">
+                        <img src="bite .jpeg" alt="Bite Cup">
+                    </div>
+                    <h3 class="feature-title">Bite the Cup</h3>
+                    <p class="feature-desc">
+                        Made from natural ingredients. Eat it or compost it!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Ready to Transform Your Coffee Ritual?</h2>
+            <p class="cta-text">Join thousands who've made the switch to edible cups.</p>
+            <a href="shop.html" class="btn btn-primary-large">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="LOGO.jpeg" alt="Cufee" class="footer-logo-img">
+                    <p class="footer-tagline">Drink responsibly. Eat deliciously.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="products.html">Products</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cuplicious. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

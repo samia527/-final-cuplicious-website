@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Cuplicious</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <img src="loader.jpeg" alt="Loading" class="loader-image">
+            <p class="loader-text">Loading Flavors...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logotext.jpeg" alt="Cufee Logo" class="logo-image">
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link active">Products</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="cart-icon-wrapper">
+                <button class="cart-icon-btn" id="cartIconBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Cuplicious Flavours</h1>
+            <p class="page-subtitle">Four artisan flavors, endless possibilities</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            
+            <!-- Filter Buttons -->
+            <div class="flavor-filters">
+                <button class="filter-btn active" data-flavor="all">All Flavors</button>
+                <button class="filter-btn" data-flavor="wafer">Wafer Cup</button>
+                <button class="filter-btn" data-flavor="vanilla">Vanilla</button>
+                <button class="filter-btn" data-flavor="dark-chocolate">Dark Chocolate</button>
+                <button class="filter-btn" data-flavor="original">Original</button>
+            </div>
+
+            <!-- Products Grid with YOUR images -->
+            <div class="products-grid" id="productsGrid">
+                
+                <!-- Product 1 - Wafer Cup -->
+                <div class="product-card" data-category="wafer">
+                    <div class="product-image">
+                        <img src="wafer cup.jpeg" alt="Wafer Cup">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wafer Cup</h3>
+                        <p class="product-desc">Light, crispy wafer texture. Perfect for espresso.</p>
+                        <p class="product-price">Rs599</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Vanilla -->
+                <div class="product-card" data-category="vanilla">
+                    <div class="product-image">
+                        <img src="vanilla.jpeg" alt="Vanilla Cup">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Vanilla</h3>
+                        <p class="product-desc">Madagascar vanilla. Smooth and sweet.</p>
+                        <p class="product-price">Rs799</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Dark Chocolate -->
+                <div class="product-card" data-category="dark-chocolate">
+                    <div class="product-image">
+                        <img src="dark chocolate.jpeg" alt="Dark Chocolate Cup">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Dark Chocolate</h3>
+                        <p class="product-desc">Rich 70% cocoa. Coffee lover's dream.</p>
+                        <p class="product-price">Rs999</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 - Original -->
+                <div class="product-card" data-category="original">
+                    <div class="product-image">
+                        <img src="orignal.jpeg" alt="Original Cup">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Original</h3>
+                        <p class="product-desc">Classic taste. Timeless quality.</p>
+                        <p class="product-price">Rs499</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="LOGO.jpeg" alt="Cufee" class="footer-logo-img">
+                    <p class="footer-tagline">Drink responsibly. Eat deliciously.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="products.html">Products</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cuplicious. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
